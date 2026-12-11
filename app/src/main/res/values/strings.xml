@@ -1,0 +1,111 @@
+<resources>
+    <string name="app_name">FindRoomie</string>
+    <string name="tagline">Find a room and the right roommate.</string>
+
+    <string name="login">Log in</string>
+    <string name="signup">Sign up</string>
+    <string name="create_account">Create account</string>
+    <string name="welcome_back">Welcome back</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="full_name">Full name</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="no_account">Don\'t have an account? Sign up</string>
+    <string name="have_account">Already have an account? Log in</string>
+    <string name="role_prompt">I am…</string>
+    <string name="role_client">Looking for a room</string>
+    <string name="role_provider">Listing a room</string>
+    <string name="please_wait">Please wait…</string>
+
+    <string name="client_dashboard_title">Find a room</string>
+    <string name="provider_dashboard_title">Your listing</string>
+    <string name="available_rooms">Available rooms</string>
+    <string name="search_location">Search by location</string>
+    <string name="max_budget">Max budget (৳ / month)</string>
+    <string name="apply_filter">Apply</string>
+    <string name="clear_filters">Clear</string>
+    <string name="messages">Messages</string>
+    <string name="logout">Log out</string>
+    <string name="retry">Retry</string>
+
+    <string name="room_details">Room details</string>
+    <string name="provider_label">Listed by</string>
+    <string name="room_provider">Room provider</string>
+    <string name="account_created">Account created.</string>
+    <string name="preferences_label">Preferences</string>
+    <string name="no_preferences">No specific preferences listed.</string>
+    <string name="chat_with_provider">Chat with provider</string>
+    <string name="your_listing">This is your listing.</string>
+
+    <string name="new_listing">List a room</string>
+    <string name="edit_listing">Edit listing</string>
+    <string name="monthly_rent">Monthly rent (৳)</string>
+    <string name="location">Location</string>
+    <string name="preferences_hint">Preferences (smoking, pets, etc.)</string>
+    <string name="save_room">Save room</string>
+    <string name="saving">Saving…</string>
+
+    <string name="chats_title">Messages</string>
+    <string name="chat_empty">No messages yet. Say hello.</string>
+    <string name="empty_chats">No conversations yet. Open a room and tap Chat with provider.</string>
+    <string name="message_hint">Write a message…</string>
+    <string name="send">Send</string>
+    <string name="unknown_user">User</string>
+    <string name="no_messages_yet">No messages yet</string>
+
+    <string name="greeting">Hi, %1$s</string>
+    <string name="room_summary">%1$s • %2$s</string>
+    <string name="rent_per_month">৳ %1$s / month</string>
+    <string name="room_live">Your listing is live.</string>
+    <string name="no_room_yet">No room listed yet.</string>
+    <string name="no_room_hint">Create a listing so clients can find you.</string>
+    <string name="list_a_room">List a room</string>
+    <string name="edit_room">Edit listing</string>
+
+    <string name="error_invalid_email">Enter a valid email address.</string>
+    <string name="error_password_required">Password is required.</string>
+    <string name="error_password_short">Use at least 8 characters.</string>
+    <string name="password_helper">At least 8 characters.</string>
+    <string name="error_passwords_mismatch">Passwords do not match.</string>
+    <string name="error_name_short">Enter your name (at least 2 characters).</string>
+    <string name="error_role_required">Choose whether you are looking for a room or listing one.</string>
+    <string name="error_invalid_credentials">Email or password is incorrect.</string>
+    <string name="error_user_not_found">No account found for that email.</string>
+    <string name="error_too_many_requests">Too many attempts. Try again in a few minutes.</string>
+    <string name="error_network">Network error. Check your connection and try again.</string>
+    <string name="error_email_in_use">An account already uses that email.</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_missing_profile">Your account profile is incomplete. Sign in again or contact support.</string>
+    <string name="error_save_profile">Account created, but your profile could not be saved. Please try again.</string>
+    <string name="error_rent">Enter a monthly rent between 1 and 1,000,000.</string>
+    <string name="error_location">Enter a location up to 80 characters.</string>
+    <string name="error_preferences">Keep preferences under 300 characters.</string>
+    <string name="error_budget">Enter a valid maximum budget.</string>
+    <string name="error_load_rooms">Could not load rooms. Check your connection.</string>
+    <string name="error_load_room">Could not load this room.</string>
+    <string name="error_room_not_found">This room is no longer available.</string>
+    <string name="error_chat_access">You do not have access to this conversation.</string>
+    <string name="error_send_failed">Message could not be sent. Try again.</string>
+    <string name="error_message_long">Messages must be 2,000 characters or fewer.</string>
+    <string name="error_connecting">Still connecting. Try again in a moment.</string>
+    <string name="error_load_chats">Could not load conversations.</string>
+    <string name="reset_email_sent">Password reset email sent. Check your inbox.</string>
+
+    <string name="empty_rooms">No rooms have been listed yet.</string>
+    <string name="empty_rooms_filter">No rooms match those filters. Try widening them.</string>
+    <string name="room_saved">Room saved.</string>
+    <string name="room_deleted">Room removed.</string>
+    <string name="delete_failed">Could not delete the room. Try again.</string>
+    <string name="logout_title">Log out?</string>
+    <string name="logout_message">You will need to sign in again to access your rooms and messages.</string>
+    <string name="delete_room_title">Remove your listing?</string>
+    <string name="delete_room_message">Clients will no longer see this room. Existing conversations are kept.</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Remove</string>
+
+    <plurals name="rooms_available">
+        <item quantity="one">%1$d room available</item>
+        <item quantity="other">%1$d rooms available</item>
+    </plurals>
+</resources>
