@@ -97,9 +97,9 @@ The pure game rules are covered by JVM unit tests, independent of Firebase:
 Covered behavior: email/name/password validation, rent parsing, location matching,
 budget filtering and sorting, preference/message length limits, and stable chat ids.
 
-The tests were added during a portfolio review. That review environment did not have a
-JDK 17 installation, so the Gradle build and tests could not be executed there; run the
-commands above before relying on them.
+Verified on Windows with JDK 17 and the Android SDK: `testDebugUnitTest` and
+`assembleDebug` both complete successfully, and all 11 unit tests pass. Instrumented
+(device/emulator) tests are still not included.
 
 ## Security notes
 

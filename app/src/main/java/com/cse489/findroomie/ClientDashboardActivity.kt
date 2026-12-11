@@ -5,7 +5,6 @@ import android.os.Bundle
 import android.view.View
 import android.widget.ProgressBar
 import android.widget.TextView
-import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
@@ -121,7 +120,7 @@ class ClientDashboardActivity : AppCompatActivity() {
                 allRooms.clear()
                 for (document in result) {
                     val room = document.toObject(Room::class.java)
-                    if (room != null && room.providerId.isNotBlank() && room.rent > 0) {
+                    if (room.providerId.isNotBlank() && room.rent > 0) {
                         allRooms.add(room)
                     }
                 }
