@@ -1,0 +1,23 @@
+# Android / Gradle build output
+*.iml
+.gradle/
+.idea/
+.kotlin/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Machine-specific SDK path
+local.properties
+
+# Firebase config and signing material must never be committed
+google-services.json
+*.jks
+*.keystore
+
+# Editor / OS noise
+*~
+.DS_Store
+Thumbs.db
